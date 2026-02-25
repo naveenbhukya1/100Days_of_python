@@ -1,0 +1,1 @@
+print("You can ride the rollercoaster!")
